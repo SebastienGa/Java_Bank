@@ -1,0 +1,18 @@
+{
+  "commit": "efc83e3bc9064f383175b393a8fbe3d7f68490ec",
+  "branch": "main",
+  "run_url": "https://github.com/SebastienGa/Java_Bank/actions/runs/51102251910",
+  "tests": {
+    "tests": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "report_files": 9
+  },
+  "failed_tests": [],
+  "line_coverage": {
+    "covered": 80,
+    "missed": 223,
+    "percent": 26.4
+  }
+}
